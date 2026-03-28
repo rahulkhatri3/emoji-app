@@ -26,7 +26,6 @@ var emojiDictionary = {
   "☺️ ": "Smiling Face",
   "😚 ": "Kissing Face with Closed Eyes",
   "😙 ": "Kissing Face with Smiling Eyes",
-  "🥲": " Smiling Face with Tear",
   "😋 ": "Face Savoring Food",
   "😛": " Face with Tongue",
   "😜": " Winking Face with Tongue",
@@ -65,7 +64,6 @@ var emojiDictionary = {
   "🤯": " Exploding Head",
   "🤠 ": "Cowboy Hat Face",
   "🥳 ": "Partying Face",
-  "🥸 ": "Disguised Face",
   "😎": " Smiling Face with Sunglasses",
   "🤓 ": "Nerd Face",
   "🧐": " Face with Monocle",
@@ -90,7 +88,6 @@ var emojiDictionary = {
   "😣": " Persevering Face",
   "😞": " Disappointed Face",
   "❤": "love",
-  "😑": "annoyance",
 };
 var emojiWeknow = Object.keys(emojiDictionary);
 export default function App() {
